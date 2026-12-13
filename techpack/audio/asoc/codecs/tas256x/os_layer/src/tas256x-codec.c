@@ -539,9 +539,6 @@ static int tas256x_mute_stream(struct snd_soc_dai *dai, int mute, int stream)
 			SNDRV_PCM_STREAM_PLAYBACK)) {
 		/* Bypass Algo Get/Set During RCV Mode */
 		if (p_tas256x->algo_bypass == 0) {
-#if IS_ENABLED(CONFIG_TAS25XX_CALIB_VAL_BIG)
-			tas25xx_update_big_data();
-#endif /* CONFIG_TAS25XX_CALIB_VAL_BIG */
 #if IS_ENABLED(CONFIG_TISA_KBIN_INTF)
 			tas25xx_algo_set_inactive();
 #endif /* CONFIG_TISA_KBIN_INTF */
