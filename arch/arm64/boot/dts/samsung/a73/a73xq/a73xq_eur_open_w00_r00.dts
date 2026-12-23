@@ -514,8 +514,8 @@
 					battery,ignore_cisd_index_d = <0x0 0x50>;
 					battery,expired_time = <0x23a0>;
 					battery,recharging_expired_time = <0x1518>;
-					battery,battery_full_capacity = <0x1194>;
-					battery,ttf_capacity = <0x113a>;
+					battery,battery_full_capacity = <0x1388>;
+					battery,ttf_capacity = <0x12fc>;
 					battery,cv_data = <0xcc4 0x398 0x3ef 0xafe 0x3ac 0x3b2 0x7de 0x3c0 0x32e 0x4ad 0x3d4 0x1cd 0x2de 0x3de 0x1f 0x2c1 0x3e8 0x0>;
 					io-channels = <0x3 0x14b>;
 					io-channel-names = "adc-temp", "n/a", "n/a", "n/a", "n/a";
